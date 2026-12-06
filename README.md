@@ -39,4 +39,6 @@ English (fluent) · Spanish (intermediate) · Portuguese (native)
 
 ---
 
+[![My 2026 GitHub Wrapped](https://git-wrapped.com/api/github/wrapped-card?username=VictorAndradeXD&theme=0)](https://git-wrapped.com/profiles/VictorAndradeXD)
+
 <p align="center"><sub>💬 Open to remote roles — feel free to reach out on LinkedIn or by email.</sub></p>
